@@ -11,8 +11,7 @@ Wille's Grammar is a free Chrome extension that checks English grammar and spell
 The extension reads the text you type in text boxes on web pages, only to check it for grammar and spelling mistakes.
 
 ## Where your text goes
-- **On-device AI (default):** when Chrome's built-in AI (Gemini Nano) is available, your text is checked on your own computer. It is not sent anywhere.
-- **LanguageTool (fallback):** when the on-device AI is not available, or the text is very long, the text is sent over HTTPS to the LanguageTool API (`api.languagetool.org`, run by LanguageTooler GmbH) to be checked. Their privacy policy applies: https://languagetool.org/legal/privacy
+- **On-device AI only:** your text is checked on your own computer by Chrome's built-in AI (Gemini Nano). It is never sent anywhere.
 
 ## What the extension does not do
 - It does not store your text. Nothing is saved to disk or synced.
